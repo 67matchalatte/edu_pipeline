@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report>
+  <row>
+    <course_code>DA-200</course_code>
+    <title>Анализ данных</title>
+    <status>completed</status>
+    <count>1</count>
+  </row>
+  <row>
+    <course_code>DA-200</course_code>
+    <title>Анализ данных</title>
+    <status>on_review</status>
+    <count>1</count>
+  </row>
+  <row>
+    <course_code>PY-100</course_code>
+    <title>Основы Python</title>
+    <status>cancelled</status>
+    <count>1</count>
+  </row>
+  <row>
+    <course_code>PY-100</course_code>
+    <title>Основы Python</title>
+    <status>completed</status>
+    <count>1</count>
+  </row>
+  <row>
+    <course_code>PY-100</course_code>
+    <title>Основы Python</title>
+    <status>enrolled</status>
+    <count>3</count>
+  </row>
+  <row>
+    <course_code>QA-150</course_code>
+    <title>Тестирование ПО</title>
+    <status>on_review</status>
+    <count>1</count>
+  </row>
+  <row>
+    <course_code>WD-300</course_code>
+    <title>Веб-разработка</title>
+    <status>enrolled</status>
+    <count>1</count>
+  </row>
+  <row>
+    <course_code>WD-300</course_code>
+    <title>Веб-разработка</title>
+    <status>on_review</status>
+    <count>1</count>
+  </row>
+</report>

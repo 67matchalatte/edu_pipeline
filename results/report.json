@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "course_code": "DA-200",
+      "title": "Анализ данных",
+      "status": "completed",
+      "count": 1
+    },
+    {
+      "course_code": "DA-200",
+      "title": "Анализ данных",
+      "status": "on_review",
+      "count": 1
+    },
+    {
+      "course_code": "PY-100",
+      "title": "Основы Python",
+      "status": "cancelled",
+      "count": 1
+    },
+    {
+      "course_code": "PY-100",
+      "title": "Основы Python",
+      "status": "completed",
+      "count": 1
+    },
+    {
+      "course_code": "PY-100",
+      "title": "Основы Python",
+      "status": "enrolled",
+      "count": 3
+    },
+    {
+      "course_code": "QA-150",
+      "title": "Тестирование ПО",
+      "status": "on_review",
+      "count": 1
+    },
+    {
+      "course_code": "WD-300",
+      "title": "Веб-разработка",
+      "status": "enrolled",
+      "count": 1
+    },
+    {
+      "course_code": "WD-300",
+      "title": "Веб-разработка",
+      "status": "on_review",
+      "count": 1
+    }
+  ]
+}

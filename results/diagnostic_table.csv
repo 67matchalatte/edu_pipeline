@@ -1,0 +1,11 @@
+﻿file,bytes,encoding,errors,verdict,details
+names_cp1251.txt,122,utf-8,strict,ошибка декодирования,байт 0xc8 в позиции 0
+names_cp1251.txt,122,utf-8-sig,strict,ошибка декодирования,байт 0xc8 в позиции 0
+names_cp1251.txt,122,cp1251,strict,верно,совпадает с эталоном
+names_cp1251.txt,122,cp1251,replace,верно,совпадает с эталоном
+names_cp1251.txt,122,latin-1,strict,искажено (mojibake),первая строка: 'Èâàíîâ Èâàí Èâàíîâè÷'
+names_utf8.txt,232,utf-8,strict,BOM в начале,лишний символ \ufeff перед первым именем
+names_utf8.txt,232,utf-8-sig,strict,верно,совпадает с эталоном
+names_utf8.txt,232,cp1251,strict,ошибка декодирования,байт 0x98 в позиции 4
+names_utf8.txt,232,cp1251,replace,искажено (mojibake),первая строка: 'п»їР�РІР°РЅРѕРІ Р�РІР°РЅ Р�РІР°РЅРѕРІРёС‡'
+names_utf8.txt,232,latin-1,strict,искажено (mojibake),первая строка: 'ï»¿Ð\x98Ð²Ð°Ð½Ð¾Ð² Ð\x98Ð²Ð°Ð½ Ð\x98Ð²Ð°Ð½Ð¾Ð²Ð¸Ñ\x87'

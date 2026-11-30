@@ -1,0 +1,10 @@
+﻿line,enrollment_id,reasons,raw
+5,EDU-202609-004,неверный номер заявки; неверный email,"EDU-202609-004,smirnova@example,QA-150,new,2026-09-16,24,online"
+9,EDU-202610-0008,неверный email,"EDU-202610-0008,,QA-150,new,2026-10-04,24,online"
+12,EDU-202610-0011,курс отсутствует в справочнике,"EDU-202610-0011,belova@example.com,XX-999,enrolled,2026-10-07,10,online"
+13,EDU-202610-0012,неверный статус,"EDU-202610-0012,gusev@example.com,DA-200,paused,2026-10-08,48,offline"
+14,EDU-202610-0013,неверная длительность,"EDU-202610-0013,titova@example.com,PY-100,enrolled,2026-10-08,-5,online"
+16,edu-202610-0015,неверный номер заявки,"edu-202610-0015,morozova@example.com,PY-100,new,2026-10-10,36,online"
+17,EDU-2026AA-0016,неверный номер заявки,"EDU-2026AA-0016,voronov@example.com,WD-300,new,2026-10-11,60,offline"
+18,EDU-202610-0017,лишние колонки,"EDU-202610-0017,pavlova@example,com,DA-200,on_review,2026-10-12,48,offline"
+20,EDU-202610-0006,дубликат: номер уже встречался в файле,"EDU-202610-0006,smirnova@example.com,PY-100,enrolled,2026-10-02,36,online"
